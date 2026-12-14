@@ -64,9 +64,31 @@ class Notice_Block_Helper
                 true
             );
 
-            wp_localize_script('notice-block-controls-util', 'EssentialBlocksLocalize', array(
+            /**
+             * `NoticeBlockLocalize`, not `EssentialBlocksLocalize`.
+             *
+             * `wp_localize_script()` emits a plain global `var`. Every plugin in
+             * the Essential Blocks family emitted the same name, so the last one
+             * printed replaced everyone else's data, and the bundles read it at
+             * render time: a sibling without `responsiveBreakpoints` printing
+             * last broke this block's editor media queries, and with Essential
+             * Blocks core active this object replaced core's.
+             *
+             * The build maps the bundle's free `EssentialBlocksLocalize` /
+             * `eb_conditional_localize` references onto these names via
+             * `config/localize.js` (see `config/modules.webpack.config.js`).
+             * Keep the two in sync.
+             */
+            wp_localize_script('notice-block-controls-util', 'NoticeBlockLocalize', array(
                 'eb_wp_version' => (float) get_bloginfo('version'),
                 'rest_rootURL' => get_rest_url(),
+                // supportPanel builds image paths off this.
+                'eb_plugins_url' => NOTICE_BLOCK_ADMIN_URL,
+                'ajax_url' => admin_url('admin-ajax.php'),
+                // ebConditionalRegisterBlockType() destructures `all_blocks`, and
+                // supportPanel indexes `all_blocks_default` without a guard.
+                'all_blocks' => (object) array(),
+                'all_blocks_default' => (object) array(),
                 /**
                  * The controls bundle interpolates these straight into the
                  * editor preview's media queries. Without them the editor
@@ -87,11 +109,11 @@ class Notice_Block_Helper
             ));
 
             if ($pagenow === 'post-new.php' || $pagenow === 'post.php') {
-                wp_localize_script('notice-block-controls-util', 'eb_conditional_localize', array(
+                wp_localize_script('notice-block-controls-util', 'NoticeBlockConditionalLocalize', array(
                     'editor_type' => 'edit-post'
                 ));
             } else if ($pagenow === 'site-editor.php' || $pagenow === 'themes.php') {
-                wp_localize_script('notice-block-controls-util', 'eb_conditional_localize', array(
+                wp_localize_script('notice-block-controls-util', 'NoticeBlockConditionalLocalize', array(
                     'editor_type' => 'edit-site'
                 ));
             }
