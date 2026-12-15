@@ -1,5 +1,5 @@
 === Notice Block ===
-Contributors: wpdevteam, re_enter_rupok, Asif2BD, rahat89, priyomukul
+Contributors: wpdevteam, re_enter_rupok, Asif2BD, rahat89, priyomukul, RahatSheikhLeon
 Tags: block, blocks, notice, notice box, alert box, warning, highlight, announcement, alert, gutenberg, gutenberg blocks
 Requires at least: 6.0
 Tested up to: 7.2
