@@ -1,6 +1,6 @@
 {
 	"name": "notice",
-	"version": "1.4.3",
+	"version": "1.4.4",
 	"description": "Example block written with ESNext standard and JSX support – build step required.",
 	"author": "WPDeveloper",
 	"license": "GPL-2.0-or-later",
@@ -12,7 +12,8 @@
 		"ensure-submodules": "node bin/ensure-submodules.js",
 		"prepare": "node bin/ensure-submodules.js --soft",
 		"prebuild": "npm run ensure-submodules",
-		"build": "set NODE_ENV=production && wp-scripts build",
+		"build": "set NODE_ENV=production && wp-scripts build && npm run build:controls",
+		"build:controls": "cd controls && ./node_modules/.bin/wp-scripts build --config ../config/modules.webpack.config.js",
 		"prestart": "npm run ensure-submodules",
 		"predist": "npm run ensure-submodules",
 		"dist": "wp dist-archive . ./notice-block.zip --format=zip",

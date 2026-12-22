@@ -1,10 +1,10 @@
 === Notice Block ===
-Contributors: wpdevteam, re_enter_rupok, Asif2BD, rahat89, priyomukul
+Contributors: wpdevteam, re_enter_rupok, Asif2BD, rahat89, priyomukul, RahatSheikhLeon
 Tags: block, blocks, notice, notice box, alert box, warning, highlight, announcement, alert, gutenberg, gutenberg blocks
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.4.3
+Stable tag: 1.4.4
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -92,6 +92,14 @@ No fonts are requested from Google when only system fonts are used.
 
 
 == Changelog ==
+
+= 1.4.4 - 22/12/2026 =
+* Fixed: Editor style conflict with other plugins
+* Fixed: Gradient reset when changing notice type
+* Fixed: Editor settings conflict with other Essential Blocks plugins
+* Improved: Switch controls visibility in block settings
+* Improved: Compatibility with WordPress 7.2
+* Few minor bug fixes & improvements
 
 = 1.4.3 - 15/11/2026 =
 * Fixed: Unsaved changes issue in editor
