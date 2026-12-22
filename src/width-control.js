@@ -22,7 +22,7 @@ const UNITS = [
 
 const setPreviewDeviceType = (device) => {
 	try {
-		const { editor_type } = window.eb_conditional_localize || {};
+		const { editor_type } = window.NoticeBlockConditionalLocalize || {};
 		const store = editor_type === "edit-site" ? "core/edit-site" : "core/edit-post";
 		const fn = dispatch(store).__experimentalSetPreviewDeviceType;
 		fn && fn(device);
