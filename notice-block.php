@@ -2,16 +2,14 @@
 
 /**
  * Plugin Name:     Notice
- * Plugin URI: 		https://essential-blocks.com
+ * Plugin URI: 		https://essential-blocks.com/
  * Description:     Put Spotlight On News, Announcements & Let The Visitors Find It Easily
- * Version:         1.4.3
+ * Version:         1.4.4
  * Author:          WPDeveloper
- * Author URI: 		https://wpdeveloper.net
+ * Author URI: 		https://wpdeveloper.com/
  * License:         GPL-2.0-or-later
  * License URI:     https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:     notice-block
- * Requires at least: 6.0
- * Requires PHP:    7.4
  *
  * @package         notice-block
  */
@@ -29,7 +27,7 @@ if (!defined('ABSPATH')) {
 }
 
 if (!defined('NOTICE_BLOCK_VERSION')) {
-	define('NOTICE_BLOCK_VERSION', "1.4.3");
+	define('NOTICE_BLOCK_VERSION', "1.4.4");
 }
 if (!defined('NOTICE_BLOCK_ADMIN_URL')) {
 	define('NOTICE_BLOCK_ADMIN_URL', plugin_dir_url(__FILE__));
