@@ -93,7 +93,7 @@ No fonts are requested from Google when only system fonts are used.
 
 == Changelog ==
 
-= 1.4.4 - 17/12/2026 =
+= 1.4.4 - 22/12/2026 =
 * Fixed: Editor style conflict with other plugins
 * Fixed: Gradient reset when changing notice type
 * Fixed: Editor settings conflict with other Essential Blocks plugins
