@@ -2,11 +2,11 @@
 
 /**
  * Plugin Name:     Notice
- * Plugin URI: 		https://essential-blocks.com
+ * Plugin URI: 		https://essential-blocks.com/
  * Description:     Put Spotlight On News, Announcements & Let The Visitors Find It Easily
  * Version:         1.4.4
  * Author:          WPDeveloper
- * Author URI: 		https://wpdeveloper.net
+ * Author URI: 		https://wpdeveloper.com/
  * License:         GPL-2.0-or-later
  * License URI:     https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:     notice-block
