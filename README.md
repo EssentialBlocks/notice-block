@@ -1,10 +1,10 @@
 # Notice Block #
-**Contributors:** [wpdevteam](https://profiles.wordpress.org/wpdevteam/), [re_enter_rupok](https://profiles.wordpress.org/re_enter_rupok/), [asif2bd](https://profiles.wordpress.org/asif2bd/), [rahat89](https://profiles.wordpress.org/rahat89/), [priyomukul](https://profiles.wordpress.org/priyomukul/)  
+**Contributors:** [wpdevteam](https://profiles.wordpress.org/wpdevteam/), [re_enter_rupok](https://profiles.wordpress.org/re_enter_rupok/), [asif2bd](https://profiles.wordpress.org/asif2bd/), [rahat89](https://profiles.wordpress.org/rahat89/), [priyomukul](https://profiles.wordpress.org/priyomukul/), [rahatsheikhleon](https://profiles.wordpress.org/rahatsheikhleon/)  
 **Tags:** block, blocks, notice, notice box, alert box, warning, highlight, announcement, alert, gutenberg, gutenberg blocks  
 **Requires at least:** 6.0  
-**Tested up to:** 7.0.3  
+**Tested up to:** 7.2  
 **Requires PHP:** 7.4  
-**Stable tag:** 1.4.1  
+**Stable tag:** 1.4.4  
 **License:** GPLv3 or later  
 **License URI:** http://www.gnu.org/licenses/gpl-3.0.html  
 
@@ -77,10 +77,42 @@ Consider checking out our other WordPress solutions & boost your WordPress websi
 
 Yes, it will work with any standard WordPress theme.
 
+## External services ##
+
+This plugin can connect to the following third-party service:
+
+**Google Fonts (fonts.googleapis.com)**
+* What it is used for: loading the web fonts a block uses when you pick a Google font in the block's typography settings.
+* When data is sent: only on pages where a block uses a Google font. The visitor's browser requests the font stylesheet from Google, which sends the visitor's IP address and browser details (such as user agent) to Google.
+* Service provider: Google LLC. [Terms of Service](https://policies.google.com/terms) | [Privacy Policy](https://policies.google.com/privacy)
+
+No fonts are requested from Google when only system fonts are used.
+
 ## Screenshots ##
 
 
 ## Changelog ##
+
+### 1.4.4 - 22/12/2026 ###
+* Fixed: Editor style conflict with other plugins
+* Fixed: Gradient reset when changing notice type
+* Fixed: Editor settings conflict with other Essential Blocks plugins
+* Improved: Switch controls visibility in block settings
+* Improved: Compatibility with WordPress 7.2
+* Few minor bug fixes & improvements
+
+### 1.4.3 - 15/11/2026 ###
+* Fixed: Unsaved changes issue in editor
+* Improved: Security enhancements
+* Few minor bug fixes & improvements
+
+### 1.4.2 - 12/11/2026 ###
+* Added: Icon, image & video media option
+* Added: Width & alignment controls
+* Fixed: Frontend conflict with Essential Blocks
+* Fixed: Dismiss button issue
+* Improved: Security enhancements
+* Few minor bug fixes & improvements
 
 ### 1.4.1 - 26/10/2026 ###
 * Improved: Security enhancements

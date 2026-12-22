@@ -42,6 +42,10 @@ npm run build       # production build into dist/
 npm start           # watch mode
 ```
 
+`npm run build` also builds the shared controls bundle (`npm run build:controls`),
+which runs out of `controls/` with its own dependencies. The first build installs
+them into `controls/node_modules` if they are missing, so it takes longer.
+
 Use npm, not yarn. `package-lock.json` is committed and CI installs with
 `npm ci`; there is no `yarn.lock`.
 
@@ -72,6 +76,7 @@ git from PHP — the check at runtime is a plain `file_exists()` guard.
 | --- | --- | --- |
 | `prepare` | `npm install`, `npm ci` | **Warns and continues.** Missing credentials must not block dependency installation. |
 | `prebuild` | `npm run build` | **Fails.** |
+| `prebuild:controls` | `npm run build`, `npm run build:controls` | **Fails** if the `controls` submodule is empty or its dependencies cannot be installed (`bin/ensure-controls-deps.js`). |
 | `prestart` | `npm start` | **Fails.** |
 | `predist` | `npm run dist` | **Fails.** |
 | `postdist` | after `npm run dist` | **Fails** if the built zip does not contain the runtime files. `bin/verify-package.js` does not count an empty directory entry as present. |

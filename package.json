@@ -13,6 +13,7 @@
 		"prepare": "node bin/ensure-submodules.js --soft",
 		"prebuild": "npm run ensure-submodules",
 		"build": "set NODE_ENV=production && wp-scripts build && npm run build:controls",
+		"prebuild:controls": "node bin/ensure-controls-deps.js",
 		"build:controls": "cd controls && ./node_modules/.bin/wp-scripts build --config ../config/modules.webpack.config.js",
 		"prestart": "npm run ensure-submodules",
 		"predist": "npm run ensure-submodules",
